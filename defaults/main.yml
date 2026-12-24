@@ -1,6 +1,6 @@
 ---
 # defaults file for kubelogin
-kubelogin_ver: 0.2.22
+kubelogin_ver: 0.2.23
 kubelogin_mirror: https://github.com/Azure/kubelogin/releases/download
 kubelogin_os_map:
   Linux: linux
@@ -611,3 +611,14 @@ kubelogin_checksums:
     linux-arm64: sha256:306a31d80af443d06fb71e04d2feaf65a6c9cf2e7e806e87b895b77fe2093ea6
     # https://github.com/Azure/kubelogin/releases/download/v0.2.22/kubelogin-win-amd64.zip.sha256
     win-amd64: sha256:62839abfdaddc35dc460bfe1d40f2c569c168b7aa090e2c831776e84f95402b9
+  '0.2.23':
+    # https://github.com/Azure/kubelogin/releases/download/v0.2.23/kubelogin-darwin-amd64.zip.sha256
+    darwin-amd64: sha256:7986652102dd7e935557d135280f3019266d058644d3b9552380c58ef528ef50
+    # https://github.com/Azure/kubelogin/releases/download/v0.2.23/kubelogin-darwin-arm64.zip.sha256
+    darwin-arm64: sha256:247186c0238522d45199c6c803811c1958a85ee6111195e75d88547f1ebeca6a
+    # https://github.com/Azure/kubelogin/releases/download/v0.2.23/kubelogin-linux-amd64.zip.sha256
+    linux-amd64: sha256:d4c6f4f6aef1bbbc187c4ce818946e8b2f0624cdf58b80f7e0beaceeb51c6c9e
+    # https://github.com/Azure/kubelogin/releases/download/v0.2.23/kubelogin-linux-arm64.zip.sha256
+    linux-arm64: sha256:b3c0bcf4b6aa87a6347dafb95049c8a28ca133ff0d2dbb384439511dbc151319
+    # https://github.com/Azure/kubelogin/releases/download/v0.2.23/kubelogin-win-amd64.zip.sha256
+    win-amd64: sha256:5a2e51d41e0ea8107c959d35d42ff2ac9cdb22b0586faddee34186bac2ee6342
