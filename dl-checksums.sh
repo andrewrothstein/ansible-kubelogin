@@ -33,4 +33,6 @@ dl_ver() {
     dl "$ver" win amd64
 }
 
-dl_ver "${1:-0.2.22}"
+for v in "${@:-0.2.23}"; do
+    dl_ver "$v"
+done
